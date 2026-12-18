@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Computer</title>
+  <meta name="claude:search" content="A personal website styled as a retro desktop file explorer. Visitors browse folders in a sidebar tree and double-click text files to open them in Notepad-style windows with a taskbar and clock. Has an About Me page and a Things I Like folder of lists, all set from one editable content file.">
+  <meta name="description" content="Personal website">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="desktop">
+    <!-- Explorer window -->
+    <section class="window explorer" id="explorer">
+      <header class="titlebar">
+        <span class="title"><span class="ticon" id="ex-icon"></span><span id="ex-title">My Computer</span></span>
+        <span class="tbuttons"><button class="tb" aria-label="Home" id="btn-home-tb">⌂</button></span>
+      </header>
+      <nav class="toolbar">
+        <button id="btn-back" title="Back">◀ Back</button>
+        <button id="btn-fwd" title="Forward">▶</button>
+        <button id="btn-up" title="Up one folder">⬆ Up</button>
+        <span class="sep"></span>
+        <button id="btn-view" title="Change view">☷ Details</button>
+      </nav>
+      <div class="addressbar">
+        <label>Address</label>
+        <div class="address" id="address"></div>
+      </div>
+      <div class="body">
+        <aside class="sidebar" id="tree" aria-label="Folders"></aside>
+        <main class="pane" id="pane" tabindex="0"></main>
+      </div>
+      <footer class="statusbar">
+        <span id="status-left"></span>
+        <span id="status-right"></span>
+      </footer>
+    </section>
+    <div id="windows"></div>
+  </div>
+
+  <footer id="taskbar">
+    <button id="start"><span class="logo"></span><span id="start-name">Start</span></button>
+    <div id="tasks"></div>
+    <div id="clock"></div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
