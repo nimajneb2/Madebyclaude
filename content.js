@@ -29,7 +29,7 @@
 
 const SITE = {
   // Shown in the window title, the browser tab and the taskbar
-  name: "Jane Doe",
+  name: "Benjamin",
 
   // Optional: a page to open automatically when someone first visits
   startup: "About Me.txt",
@@ -39,7 +39,7 @@ const SITE = {
       name: "About Me.txt",
       date: "2026-12-18",
       content: `
-        # Hi, I'm Jane 👋
+        # Hi, I'm Benjamin 👋
 
         Welcome to my little corner of the internet. Have a look around:
         **double-click** anything to open it (one tap on a phone).
