@@ -69,12 +69,20 @@ const SITE = {
           content: `
             # Music 🎧
 
-            Stuff on repeat lately:
+            Albums that I enjoy:
 
-            1. Some album I can't stop playing
-            2. A band my friend recommended
-            3. Lo-fi beats to write code to
+            1. Pink Floyd - Dark Side of the Moon
+            2. Morcheeba - Blood Like Lemonade
+            3. Eric Clapton - Slowhand
 
+            Bands that I like:
+            1. Sneaker Pimps
+            2. Pink Floyd
+            3. Morcheeba
+            4. Led Zeppelin
+            5. Eric Clapton
+            6. Olivia Dean
+            
             > "Without music, life would be a mistake." — Nietzsche
           `,
         },
@@ -84,11 +92,9 @@ const SITE = {
           content: `
             # Books 📚
 
-            - **A great novel** — read it in one weekend
-            - **A non-fiction book** — changed how I think about work
-            - **A sci-fi classic** — still holds up
+            - **I won't lie, I don't read.
 
-            Currently reading: *something long and ambitious*.
+            Currently reading: *something very short and ambitious*.
           `,
         },
         {
@@ -97,9 +103,8 @@ const SITE = {
           content: `
             # Movies & TV 🎬
 
-            - A cozy comfort show
-            - That one movie I quote too much
-            - A documentary everyone should watch
+            - Remarkably Bright Creatures
+            - The Art of Racing in the Rain
           `,
         },
         {
@@ -122,7 +127,7 @@ const SITE = {
           content: `
             # Projects
 
-            Things I've made. Add a file here for each one!
+            Setting up Claude Code to manage my homelab.
 
             - **This website** — a personal site that looks like a file explorer
           `,
